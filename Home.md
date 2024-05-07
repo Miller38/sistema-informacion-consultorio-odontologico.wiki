@@ -1,5 +1,3 @@
-¡Entendido! Aquí tienes una estructura revisada que se adapta mejor a una aplicación de escritorio:
-
 # Wiki para la Aplicación de Consultorio Odontológico
 
 ## Introducción
@@ -41,10 +39,9 @@ Inserta aquí algunas capturas de pantalla de la aplicación para mostrar su int
 Para cualquier problema o consulta, no dudes en abrir un issue en el repositorio o contactar al equipo de desarrollo en [correo electrónico del equipo].
 
 ## Licencia
-Este proyecto está bajo la licencia [nombre de la licencia]. Consulta el archivo `LICENSE` para más detalles.
+Este proyecto está bajo la licencia open source.
 
 ## Autores
 - [Nombre del autor 1](https://github.com/autor1)
 - [Nombre del autor 2](https://github.com/autor2)
 
-Esta estructura se centra en la distribución y ejecución de la aplicación de escritorio, así como en las funcionalidades principales que ofrece. Puedes personalizarla según las necesidades y características específicas de tu aplicación.
